@@ -22,7 +22,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/yushu-ing/MacOverseas"><img src="assets/mac-overseas.jpg" width="100%" alt="MacOverseas"></a>
-      <br><b>MacOverseas（Mac解锁助手）</b> &nbsp;<sub><code>Swift · Liquid Glass</code> &nbsp;<!--stars:yushu-ing/MacOverseas-->★ 1,389<!--/stars--></sub>
+      <br><b>MacOverseas（Mac解锁助手）</b> &nbsp;<sub><code>Swift · Liquid Glass</code> &nbsp;<!--stars:yushu-ing/MacOverseas-->★ 1,392<!--/stars--></sub>
       <br><sub>原生 macOS 跨区 Apple 生态体检与解锁启动台。免关 SIP 解锁 Siri 接任意大模型、Apple News、国际地图与私密代理，以及国行 Apple 智能。</sub>
       <br><sub><a href="https://yushu-ing.github.io/MacOverseas/">website</a> · <a href="https://github.com/yushu-ing/MacOverseas">source</a></sub>
     </td>
@@ -36,7 +36,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/chuupiAye/macgps"><img src="assets/macgps.jpg" width="100%" alt="MacGPS"></a>
-      <br><b>MacGPS（Mac位置修改）</b> &nbsp;<sub><code>Swift · macOS</code> &nbsp;<!--stars:chuupiAye/macgps-->★ 38<!--/stars--></sub>
+      <br><b>MacGPS（Mac位置修改）</b> &nbsp;<sub><code>Swift · macOS</code> &nbsp;<!--stars:chuupiAye/macgps-->★ 39<!--/stars--></sub>
       <br><sub>纯原生 macOS 模拟定位工具（个人开源代表作，配套 MacOverseas）。支持多地图源切换、分享链接解析与一键备份还原。</sub>
       <br><sub><a href="https://github.com/chuupiAye/macgps/releases">releases</a> · <a href="https://github.com/chuupiAye/macgps">source</a></sub>
     </td>
@@ -55,8 +55,8 @@
 
 | Repository | What it is | Stack | Stars |
 |:--|:--|:--|--:|
-| [**yushu-ing/MacOverseas**](https://github.com/yushu-ing/MacOverseas) | 原生 macOS 跨区解锁与 Siri 大模型伴侣 | Swift · macOS | <!--stars:yushu-ing/MacOverseas-->★ 1,389<!--/stars--> |
-| [**chuupiAye/macgps**](https://github.com/chuupiAye/macgps) | 纯原生 macOS 地图模拟定位与一键恢复工具 | Swift · macOS | <!--stars:chuupiAye/macgps-->★ 38<!--/stars--> |
+| [**yushu-ing/MacOverseas**](https://github.com/yushu-ing/MacOverseas) | 原生 macOS 跨区解锁与 Siri 大模型伴侣 | Swift · macOS | <!--stars:yushu-ing/MacOverseas-->★ 1,392<!--/stars--> |
+| [**chuupiAye/macgps**](https://github.com/chuupiAye/macgps) | 纯原生 macOS 地图模拟定位与一键恢复工具 | Swift · macOS | <!--stars:chuupiAye/macgps-->★ 39<!--/stars--> |
 | [**yushu-ing/f50pro-suite**](https://github.com/yushu-ing/f50pro-suite) | 中兴 F50 Pro 5G 软路由 3D 控制台与双端 App | HTML · Swift · Kotlin | <!--stars:yushu-ing/f50pro-suite-->★ 34<!--/stars--> |
 | [**yushu-ing/siri-llm**](https://github.com/yushu-ing/siri-llm) | 免服务器将 Siri 接入自定义大模型规则脚本 | JavaScript | <!--stars:yushu-ing/siri-llm-->★ 1<!--/stars--> |
 | [**chuupiAye/color-focus**](https://github.com/chuupiAye/color-focus) | 面向高专注阅读的 Agent 彩色排版 Skill 与离线配色器 | HTML · Skill | <!--stars:chuupiAye/color-focus-->—<!--/stars--> |
