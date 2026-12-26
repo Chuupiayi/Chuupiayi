@@ -22,13 +22,13 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/yushu-ing/MacOverseas"><img src="assets/mac-overseas.jpg" width="100%" alt="MacOverseas"></a>
-      <br><b>MacOverseas（Mac解锁助手）</b> &nbsp;<sub><code>Swift · Liquid Glass</code> &nbsp;<!--stars:yushu-ing/MacOverseas-->★ 1,939<!--/stars--></sub>
+      <br><b>MacOverseas（Mac解锁助手）</b> &nbsp;<sub><code>Swift · Liquid Glass</code> &nbsp;<!--stars:yushu-ing/MacOverseas-->★ 1,940<!--/stars--></sub>
       <br><sub>原生 macOS 跨区 Apple 生态体检与解锁启动台。免关 SIP 解锁 Siri 接任意大模型、Apple News、国际地图与私密代理，以及国行 Apple 智能。</sub>
       <br><sub><a href="https://yushu-ing.github.io/MacOverseas/">website</a> · <a href="https://github.com/yushu-ing/MacOverseas">source</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/yushu-ing/f50pro-suite"><img src="assets/f50pro-suite.jpg" width="100%" alt="F50 Pro Suite"></a>
-      <br><b>F50 Pro Suite</b> &nbsp;<sub><code>OpenWrt · Swift · Kotlin</code> &nbsp;<!--stars:yushu-ing/f50pro-suite-->★ 34<!--/stars--></sub>
+      <br><b>F50 Pro Suite</b> &nbsp;<sub><code>OpenWrt · Swift · Kotlin</code> &nbsp;<!--stars:yushu-ing/f50pro-suite-->★ 35<!--/stars--></sub>
       <br><sub>中兴 F50 Pro 5G 随身软路由开源伴侣套件：单文件机内 3D HTML 网页控制台、iOS / Android 原生液态玻璃 App 与网络脚本。</sub>
       <br><sub><a href="https://github.com/yushu-ing/f50pro-suite/releases">releases</a> · <a href="https://github.com/yushu-ing/f50pro-suite">source</a></sub>
     </td>
@@ -55,9 +55,9 @@
 
 | Repository | What it is | Stack | Stars |
 |:--|:--|:--|--:|
-| [**yushu-ing/MacOverseas**](https://github.com/yushu-ing/MacOverseas) | 原生 macOS 跨区解锁与 Siri 大模型伴侣 | Swift · macOS | <!--stars:yushu-ing/MacOverseas-->★ 1,939<!--/stars--> |
+| [**yushu-ing/MacOverseas**](https://github.com/yushu-ing/MacOverseas) | 原生 macOS 跨区解锁与 Siri 大模型伴侣 | Swift · macOS | <!--stars:yushu-ing/MacOverseas-->★ 1,940<!--/stars--> |
 | [**chuupiAye/macgps**](https://github.com/chuupiAye/macgps) | 纯原生 macOS 地图模拟定位与一键恢复工具 | Swift · macOS | <!--stars:chuupiAye/macgps-->★ 49<!--/stars--> |
-| [**yushu-ing/f50pro-suite**](https://github.com/yushu-ing/f50pro-suite) | 中兴 F50 Pro 5G 软路由 3D 控制台与双端 App | HTML · Swift · Kotlin | <!--stars:yushu-ing/f50pro-suite-->★ 34<!--/stars--> |
+| [**yushu-ing/f50pro-suite**](https://github.com/yushu-ing/f50pro-suite) | 中兴 F50 Pro 5G 软路由 3D 控制台与双端 App | HTML · Swift · Kotlin | <!--stars:yushu-ing/f50pro-suite-->★ 35<!--/stars--> |
 | [**yushu-ing/siri-llm**](https://github.com/yushu-ing/siri-llm) | 免服务器将 Siri 接入自定义大模型规则脚本 | JavaScript | <!--stars:yushu-ing/siri-llm-->★ 2<!--/stars--> |
 | [**chuupiAye/color-focus**](https://github.com/chuupiAye/color-focus) | 面向高专注阅读的 Agent 彩色排版 Skill 与离线配色器 | HTML · Skill | <!--stars:chuupiAye/color-focus-->—<!--/stars--> |
 
