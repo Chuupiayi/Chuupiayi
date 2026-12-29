@@ -42,7 +42,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/yushu-ing/siri-llm"><img src="assets/siri-llm.jpg" width="100%" alt="Siri LLM"></a>
-      <br><b>Siri LLM（Siri 大模型）</b> &nbsp;<sub><code>JavaScript · iOS</code> &nbsp;<!--stars:yushu-ing/siri-llm-->★ 4<!--/stars--></sub>
+      <br><b>Siri LLM（Siri 大模型）</b> &nbsp;<sub><code>JavaScript · iOS</code> &nbsp;<!--stars:yushu-ing/siri-llm-->★ 5<!--/stars--></sub>
       <br><sub>Surge / 小火箭 / Loon / QX / Stash 通用，免服务器将 Siri 问答、写作工具与视觉智能接入 Claude / GPT / Gemini / DeepSeek。</sub>
       <br><sub><a href="https://github.com/yushu-ing/siri-llm">source &amp; guide</a></sub>
     </td>
@@ -58,7 +58,7 @@
 | [**yushu-ing/MacOverseas**](https://github.com/yushu-ing/MacOverseas) | 原生 macOS 跨区解锁与 Siri 大模型伴侣 | Swift · macOS | <!--stars:yushu-ing/MacOverseas-->★ 2,020<!--/stars--> |
 | [**chuupiAye/macgps**](https://github.com/chuupiAye/macgps) | 纯原生 macOS 地图模拟定位与一键恢复工具 | Swift · macOS | <!--stars:chuupiAye/macgps-->★ 52<!--/stars--> |
 | [**yushu-ing/f50pro-suite**](https://github.com/yushu-ing/f50pro-suite) | 中兴 F50 Pro 5G 软路由 3D 控制台与双端 App | HTML · Swift · Kotlin | <!--stars:yushu-ing/f50pro-suite-->★ 37<!--/stars--> |
-| [**yushu-ing/siri-llm**](https://github.com/yushu-ing/siri-llm) | 免服务器将 Siri 接入自定义大模型规则脚本 | JavaScript | <!--stars:yushu-ing/siri-llm-->★ 4<!--/stars--> |
+| [**yushu-ing/siri-llm**](https://github.com/yushu-ing/siri-llm) | 免服务器将 Siri 接入自定义大模型规则脚本 | JavaScript | <!--stars:yushu-ing/siri-llm-->★ 5<!--/stars--> |
 | [**chuupiAye/color-focus**](https://github.com/chuupiAye/color-focus) | 面向高专注阅读的 Agent 彩色排版 Skill 与离线配色器 | HTML · Skill | <!--stars:chuupiAye/color-focus-->—<!--/stars--> |
 
 <br>
